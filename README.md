@@ -4,6 +4,28 @@
 
 Un proyecto fullstack que utiliza React + Vite en el frontend y Node.js + Express en el backend para generar historias de terror personalizadas usando la API de Groq.
 
+## Capturas del Proyecto
+
+<div align="left">
+
+### Página Principal
+
+<img src="halloproject/public/imagenes/Screenshot 2025-10-16 130644.png" alt="Página Principal" width="900"/>
+
+### Generador de Historias
+
+<img src="halloproject/public/imagenes/Screenshot 2025-10-16 132055.png" alt="Generador de Historias" width="900"/>
+
+### Historia Generada
+
+<img src="halloproject/public/imagenes/Screenshot 2025-10-16 132117.png" alt="Historia Generada" width="900"/>
+
+### Interfaz Completa
+
+<img src="halloproject/public/imagenes/Screenshot 2025-10-16 132209.png" alt="Interfaz Completa" width="900"/>
+
+</div>
+
 ## ¿Qué hace este proyecto?
 
 Este generador te permite crear historias de terror simplemente introduciendo las palabras clave que tú quieras. La inteligencia artificial de Groq se encarga de crear narrativas terroríficas basadas en tus palabras.
@@ -115,25 +137,5 @@ MasAllaUmbral/
 │   ├── public/            # Archivos estáticos
 │   └── package.json       # Dependencias del frontend
 ```
-
-<div align="left">
-
-### Página Principal
-
-<img src="public/imagenes/Screenshot 2025-10-16 130644.png" alt="Página Principal" width="900"/>
-
-### Generador de Historias
-
-<img src="public/imagenes/Screenshot 2025-10-16 132055.png" alt="Generador de Historias" width="900"/>
-
-### Historia Generada
-
-<img src="public/imagenes/Screenshot 2025-10-16 132117.png" alt="Historia Generada" width="900"/>
-
-### Interfaz Completa
-
-<img src="public/imagenes/Screenshot 2025-10-16 132209.png" alt="Interfaz Completa" width="900"/>
-
-</div>
 
 **¡Prepárate para atravesar el umbral!**
