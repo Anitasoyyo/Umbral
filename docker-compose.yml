@@ -1,0 +1,30 @@
+services:
+  # Servicio del backend (Express + Node.js)
+  backend:
+    build: ./backend
+    container_name: umbral-backend
+    ports:
+      - "5000:5000"
+    environment:
+      - NODE_ENV=production
+    env_file:
+      - ./backend/.env
+    restart: unless-stopped
+    networks:
+      - umbral-network
+
+  # Servicio del frontend (React + Vite)
+  frontend:
+    build: ./halloproject
+    container_name: umbral-frontend
+    ports:
+      - "5173:5173"
+    depends_on:
+      - backend
+    restart: unless-stopped
+    networks:
+      - umbral-network
+
+networks:
+  umbral-network:
+    driver: bridge

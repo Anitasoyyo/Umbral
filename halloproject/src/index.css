@@ -38,7 +38,7 @@ body {
 }
 
 h1 {
-  font-size: clamp(2rem, 6vw, 4em);
+  font-size: clamp(2rem, 6vw, 4em);/*CLAMP sirve para hacer el texto responsive :2rem corresponde a la medida mínima, 6vw a la medida relativa y 4em a la medida máxima*/
   line-height: 1.1;
   font-family: "Jeju Myeongjo", serif;
   color: RGB(249, 238, 172);
@@ -67,7 +67,7 @@ button:focus-visible {
   outline: 4px auto -webkit-focus-ring-color;
 }
 
-/* Media Queries para Responsive Design */
+/* Media Queries para los diseños :Responsive Design */
 @media (max-width: 768px) {
   body {
     min-width: 100%;

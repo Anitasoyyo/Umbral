@@ -114,6 +114,47 @@ npm run dev
 
 La aplicación estará disponible en `http://localhost:5173`
 
+### Ejecución con Docker 🐳
+
+La forma más sencilla de ejecutar todo el proyecto es usando Docker:
+
+#### Requisitos
+
+- Docker Desktop instalado
+- Docker Compose
+
+#### Pasos
+
+1. Asegúrate de tener tu archivo `.env` en la carpeta `backend` con tu API key de Groq:
+
+```env
+GROQ_API_KEY=tu_api_key_aqui
+```
+
+2. Desde la raíz del proyecto, ejecuta:
+
+```bash
+docker-compose up
+```
+
+3. Accede a la aplicación:
+
+   - **Frontend**: `http://localhost:5173`
+   - **Backend**: `http://localhost:3000`
+
+4. Para detener los contenedores:
+
+```bash
+docker-compose down
+```
+
+#### Ventajas de usar Docker
+
+No necesitas instalar Node.js ni dependencias  
+ Todo funciona de forma aislada  
+ Fácil de compartir y desplegar  
+ Mismo entorno en cualquier máquina
+
 ## Cómo Usar
 
 1. **Abre la aplicación** en tu navegador
