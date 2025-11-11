@@ -1,24 +1,43 @@
+# ═══════════════════════════════════════════════════════
+# Docker Compose para DESARROLLO
+# Uso: docker-compose up --build
+# ═══════════════════════════════════════════════════════
+
 services:
+  # ─────────────────────────────────────────────────────
   # Servicio del backend (Express + Node.js)
+  # ─────────────────────────────────────────────────────
   backend:
-    build: ./backend
-    container_name: umbral-backend
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: umbral-backend-dev
     ports:
       - "5000:5000"
+      # ↑      ↑
+      # │      └─ Puerto DENTRO del contenedor (donde Express escucha)
+      # └──────── Puerto FUERA en tu PC (localhost:5000 en el navegador)
     environment:
-      - NODE_ENV=production
+      - NODE_ENV=development
     env_file:
       - ./backend/.env
     restart: unless-stopped
     networks:
       - umbral-network
 
-  # Servicio del frontend (React + Vite)
+  # ─────────────────────────────────────────────────────
+  # Servicio del frontend (React + Vite) - DESARROLLO
+  # ─────────────────────────────────────────────────────
   frontend:
-    build: ./halloproject
-    container_name: umbral-frontend
+    build:
+      context: ./halloproject
+      dockerfile: Dockerfile
+    container_name: umbral-frontend-dev
     ports:
       - "5173:5173"
+      # ↑      ↑
+      # │      └─ Puerto DENTRO del contenedor (donde Vite escucha)
+      # └──────── Puerto FUERA en tu PC (localhost:5173 en el navegador)
     depends_on:
       - backend
     restart: unless-stopped

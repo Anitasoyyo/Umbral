@@ -111,6 +111,11 @@ IMPORTANTE: Escribe SOLO la historia. No añadas comentarios, notas o explicacio
   return story; //devuelve la historia generada
 }
 
+// Ruta de health check para Docker HEALTHCHECK
+app.get("/health", (req, res) => {
+  res.status(200).json({ status: "ok" });
+});
+
 // Ruta de prueba para pedir información básica del servicio y no las muestra en el navegador al abrir localhost:5000
 app.get("/", (req, res) => {
   //req es la solicitud y res es la respuesta
